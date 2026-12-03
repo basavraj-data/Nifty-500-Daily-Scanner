@@ -3,6 +3,10 @@
   "entry_date": "2026-11-05",
   "entry_price": 1140.9
  },
+ "ABBOTINDIA": {
+  "entry_date": "2026-12-03",
+  "entry_price": 28470.0
+ },
  "ABCAPITAL": {
   "entry_date": "2026-11-05",
   "entry_price": 396.1
@@ -63,10 +67,6 @@
   "entry_date": "2026-11-04",
   "entry_price": 8599.5
  },
- "APOLLOTYRE": {
-  "entry_date": "2026-11-05",
-  "entry_price": 418.85
- },
  "ASAHIINDIA": {
   "entry_date": "2026-11-03",
   "entry_price": 991.45
@@ -115,6 +115,10 @@
   "entry_date": "2026-10-16",
   "entry_price": 1905.0
  },
+ "BIOCON": {
+  "entry_date": "2026-12-03",
+  "entry_price": 378.8
+ },
  "BLUESTARCO": {
   "entry_date": "2026-11-19",
   "entry_price": 1764.0
@@ -151,9 +155,17 @@
   "entry_date": "2026-11-18",
   "entry_price": 1417.0
  },
+ "CMPDI": {
+  "entry_date": "2026-12-03",
+  "entry_price": 206.98
+ },
  "COFORGE": {
   "entry_date": "2026-10-13",
   "entry_price": 1929.0
+ },
+ "COHANCE": {
+  "entry_date": "2026-12-03",
+  "entry_price": 520.45
  },
  "COROMANDEL": {
   "entry_date": "2026-11-11",
@@ -167,10 +179,6 @@
   "entry_date": "2026-11-18",
   "entry_price": 11345.0
  },
- "CUB": {
-  "entry_date": "2026-11-12",
-  "entry_price": 235.89
- },
  "CUPID": {
   "entry_date": "2026-10-21",
   "entry_price": 340.75
@@ -178,6 +186,10 @@
  "CYIENT": {
   "entry_date": "2026-10-23",
   "entry_price": 1233.0
+ },
+ "DATAPATTNS": {
+  "entry_date": "2026-12-03",
+  "entry_price": 4425.0
  },
  "DELHIVERY": {
   "entry_date": "2026-11-05",
@@ -215,10 +227,6 @@
   "entry_date": "2026-11-03",
   "entry_price": 1976.6
  },
- "ENDURANCE": {
-  "entry_date": "2026-11-19",
-  "entry_price": 2593.8
- },
  "ENGINERSIN": {
   "entry_date": "2026-11-04",
   "entry_price": 300.85
@@ -239,13 +247,17 @@
   "entry_date": "2026-11-04",
   "entry_price": 18148.0
  },
+ "FORTIS": {
+  "entry_date": "2026-12-03",
+  "entry_price": 872.75
+ },
  "FRACTAL": {
   "entry_date": "2026-11-04",
   "entry_price": 835.65
  },
- "GABRIEL": {
-  "entry_date": "2026-11-12",
-  "entry_price": 1641.2
+ "GAIL": {
+  "entry_date": "2026-12-03",
+  "entry_price": 189.96
  },
  "GLAND": {
   "entry_date": "2026-11-03",
@@ -258,10 +270,6 @@
  "GMRAIRPORT": {
   "entry_date": "2026-11-05",
   "entry_price": 99.3
- },
- "GODREJIND": {
-  "entry_date": "2026-11-12",
-  "entry_price": 1084.1
  },
  "GODREJPROP": {
   "entry_date": "2026-11-04",
@@ -387,13 +395,13 @@
   "entry_date": "2026-11-06",
   "entry_price": 590.75
  },
- "KARURVYSYA": {
-  "entry_date": "2026-11-06",
-  "entry_price": 370.05
- },
  "KFINTECH": {
   "entry_date": "2026-11-05",
   "entry_price": 926.4
+ },
+ "KIMS": {
+  "entry_date": "2026-12-03",
+  "entry_price": 781.8
  },
  "KOTAKBANK": {
   "entry_date": "2026-10-27",
@@ -475,10 +483,6 @@
   "entry_date": "2026-10-13",
   "entry_price": 240.67
  },
- "MFSL": {
-  "entry_date": "2026-11-12",
-  "entry_price": 1375.0
- },
  "MGL": {
   "entry_date": "2026-11-05",
   "entry_price": 1106.0
@@ -495,9 +499,17 @@
   "entry_date": "2026-11-05",
   "entry_price": 125920.0
  },
+ "MSUMI": {
+  "entry_date": "2026-12-03",
+  "entry_price": 41.14
+ },
  "NAVINFLUOR": {
   "entry_date": "2026-11-05",
   "entry_price": 8845.0
+ },
+ "NETWEB": {
+  "entry_date": "2026-12-03",
+  "entry_price": 4478.4
  },
  "NEULANDLAB": {
   "entry_date": "2026-11-13",
@@ -551,10 +563,6 @@
   "entry_date": "2026-10-19",
   "entry_price": 121.9
  },
- "PNBHOUSING": {
-  "entry_date": "2026-11-20",
-  "entry_price": 1191.3
- },
  "POONAWALLA": {
   "entry_date": "2026-11-05",
   "entry_price": 474.95
@@ -583,6 +591,10 @@
   "entry_date": "2026-11-12",
   "entry_price": 4638.2
  },
+ "RAINBOW": {
+  "entry_date": "2026-12-03",
+  "entry_price": 1341.9
+ },
  "RBLBANK": {
   "entry_date": "2026-11-20",
   "entry_price": 398.3
@@ -610,10 +622,6 @@
  "SBIN": {
   "entry_date": "2026-11-05",
   "entry_price": 1006.4
- },
- "SCHAEFFLER": {
-  "entry_date": "2026-12-02",
-  "entry_price": 3757.4
  },
  "SHYAMMETL": {
   "entry_date": "2026-10-14",
@@ -671,10 +679,6 @@
   "entry_date": "2026-11-13",
   "entry_price": 3120.3
  },
- "TITAGARH": {
-  "entry_date": "2026-12-02",
-  "entry_price": 761.0
- },
  "TRENT": {
   "entry_date": "2026-10-30",
   "entry_price": 3017.3
@@ -690,10 +694,6 @@
  "UBL": {
   "entry_date": "2026-11-19",
   "entry_price": 1271.6
- },
- "UCOBANK": {
-  "entry_date": "2026-11-19",
-  "entry_price": 25.08
  },
  "UNIONBANK": {
   "entry_date": "2026-10-22",
