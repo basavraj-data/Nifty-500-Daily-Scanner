@@ -119,6 +119,10 @@
   "entry_date": "2026-12-03",
   "entry_price": 378.8
  },
+ "BLS": {
+  "entry_date": "2026-12-04",
+  "entry_price": 233.22
+ },
  "BLUESTARCO": {
   "entry_date": "2026-11-19",
   "entry_price": 1764.0
@@ -142,14 +146,6 @@
  "CEATLTD": {
   "entry_date": "2026-11-04",
   "entry_price": 3415.1
- },
- "CEMPRO": {
-  "entry_date": "2026-10-29",
-  "entry_price": 1287.4
- },
- "CHOLAFIN": {
-  "entry_date": "2026-11-05",
-  "entry_price": 1760.0
  },
  "CIPLA": {
   "entry_date": "2026-11-18",
@@ -259,6 +255,10 @@
   "entry_date": "2026-12-03",
   "entry_price": 189.96
  },
+ "GILLETTE": {
+  "entry_date": "2026-12-04",
+  "entry_price": 7542.5
+ },
  "GLAND": {
   "entry_date": "2026-11-03",
   "entry_price": 3158.9
@@ -270,6 +270,10 @@
  "GMRAIRPORT": {
   "entry_date": "2026-11-05",
   "entry_price": 99.3
+ },
+ "GODREJCP": {
+  "entry_date": "2026-12-04",
+  "entry_price": 935.85
  },
  "GODREJPROP": {
   "entry_date": "2026-11-04",
@@ -347,10 +351,6 @@
   "entry_date": "2026-11-03",
   "entry_price": 5025.0
  },
- "INDUSINDBK": {
-  "entry_date": "2026-11-12",
-  "entry_price": 931.35
- },
  "INOXINDIA": {
   "entry_date": "2026-11-18",
   "entry_price": 2123.2
@@ -427,6 +427,10 @@
   "entry_date": "2026-11-05",
   "entry_price": 718.35
  },
+ "LICHSGFIN": {
+  "entry_date": "2026-12-04",
+  "entry_price": 604.0
+ },
  "LICI": {
   "entry_date": "2026-11-20",
   "entry_price": 410.7
@@ -482,10 +486,6 @@
  "MEESHO": {
   "entry_date": "2026-10-13",
   "entry_price": 240.67
- },
- "MGL": {
-  "entry_date": "2026-11-05",
-  "entry_price": 1106.0
  },
  "MINDACORP": {
   "entry_date": "2026-11-03",
@@ -559,6 +559,10 @@
   "entry_date": "2026-11-20",
   "entry_price": 1620.0
  },
+ "PINELABS": {
+  "entry_date": "2026-12-04",
+  "entry_price": 174.03
+ },
  "PNB": {
   "entry_date": "2026-10-19",
   "entry_price": 121.9
@@ -566,10 +570,6 @@
  "POONAWALLA": {
   "entry_date": "2026-11-05",
   "entry_price": 474.95
- },
- "POWERGRID": {
-  "entry_date": "2026-11-20",
-  "entry_price": 269.0
  },
  "PPLPHARMA": {
   "entry_date": "2026-10-28",
@@ -655,10 +655,6 @@
   "entry_date": "2026-10-28",
   "entry_price": 410.85
  },
- "TATACAP": {
-  "entry_date": "2026-11-05",
-  "entry_price": 347.85
- },
  "TATACHEM": {
   "entry_date": "2026-11-19",
   "entry_price": 650.05
@@ -671,13 +667,13 @@
   "entry_date": "2026-10-14",
   "entry_price": 3623.1
  },
+ "TATAINVEST": {
+  "entry_date": "2026-12-04",
+  "entry_price": 640.7
+ },
  "TECHM": {
   "entry_date": "2026-10-15",
   "entry_price": 1650.0
- },
- "TIMKEN": {
-  "entry_date": "2026-11-13",
-  "entry_price": 3120.3
  },
  "TRENT": {
   "entry_date": "2026-10-30",
@@ -714,6 +710,10 @@
  "URBANCO": {
   "entry_date": "2026-11-12",
   "entry_price": 167.9
+ },
+ "VAML": {
+  "entry_date": "2026-12-04",
+  "entry_price": 403.55
  },
  "VEDPOWER": {
   "entry_date": "2026-11-04",
