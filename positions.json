@@ -39,6 +39,10 @@
   "entry_date": "2026-11-13",
   "entry_price": 285.93
  },
+ "AETHER": {
+  "entry_date": "2026-12-16",
+  "entry_price": 1924.4
+ },
  "ANANDRATHI": {
   "entry_date": "2026-10-22",
   "entry_price": 2223.0
@@ -102,6 +106,10 @@
  "BEL": {
   "entry_date": "2026-11-04",
   "entry_price": 398.0
+ },
+ "BELRISE": {
+  "entry_date": "2026-12-16",
+  "entry_price": 243.17
  },
  "BHARTIARTL": {
   "entry_date": "2026-10-16",
@@ -259,9 +267,9 @@
   "entry_date": "2026-11-03",
   "entry_price": 2408.0
  },
- "GODREJCP": {
-  "entry_date": "2026-12-04",
-  "entry_price": 935.85
+ "GODREJIND": {
+  "entry_date": "2026-12-16",
+  "entry_price": 1116.4
  },
  "GODREJPROP": {
   "entry_date": "2026-11-04",
@@ -307,25 +315,13 @@
   "entry_date": "2026-11-03",
   "entry_price": 1424.5
  },
- "IDFCFIRSTB": {
-  "entry_date": "2026-11-12",
-  "entry_price": 80.93
- },
  "IGIL": {
   "entry_date": "2026-10-22",
   "entry_price": 353.2
  },
- "IGL": {
-  "entry_date": "2026-12-02",
-  "entry_price": 152.04
- },
  "INDHOTEL": {
   "entry_date": "2026-10-16",
   "entry_price": 772.1
- },
- "INDIANB": {
-  "entry_date": "2026-11-05",
-  "entry_price": 892.15
  },
  "INDIGO": {
   "entry_date": "2026-11-03",
@@ -355,10 +351,6 @@
   "entry_date": "2026-11-05",
   "entry_price": 361.95
  },
- "JSWCEMENT": {
-  "entry_date": "2026-11-19",
-  "entry_price": 124.05
- },
  "JYOTICNC": {
   "entry_date": "2026-11-12",
   "entry_price": 1072.0
@@ -370,10 +362,6 @@
  "KFINTECH": {
   "entry_date": "2026-11-05",
   "entry_price": 926.4
- },
- "KIMS": {
-  "entry_date": "2026-12-03",
-  "entry_price": 781.8
  },
  "KOTAKBANK": {
   "entry_date": "2026-10-27",
@@ -471,10 +459,6 @@
   "entry_date": "2026-11-05",
   "entry_price": 8845.0
  },
- "NETWEB": {
-  "entry_date": "2026-12-03",
-  "entry_price": 4478.4
- },
  "NEULANDLAB": {
   "entry_date": "2026-11-13",
   "entry_price": 21078.0
@@ -510,6 +494,10 @@
  "PNB": {
   "entry_date": "2026-10-19",
   "entry_price": 121.9
+ },
+ "POLYMED": {
+  "entry_date": "2026-12-16",
+  "entry_price": 1753.1
  },
  "POONAWALLA": {
   "entry_date": "2026-11-05",
@@ -610,10 +598,6 @@
  "TATACONSUM": {
   "entry_date": "2026-10-29",
   "entry_price": 1021.0
- },
- "TATAELXSI": {
-  "entry_date": "2026-10-14",
-  "entry_price": 3623.1
  },
  "TCS": {
   "entry_date": "2026-12-15",
