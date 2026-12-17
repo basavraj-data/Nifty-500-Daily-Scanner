@@ -83,6 +83,10 @@
   "entry_date": "2026-11-05",
   "entry_price": 1280.0
  },
+ "AZAD": {
+  "entry_date": "2026-12-17",
+  "entry_price": 2721.2
+ },
  "BAJAJHLDNG": {
   "entry_date": "2026-11-11",
   "entry_price": 11340.0
@@ -114,6 +118,10 @@
  "BHARTIARTL": {
   "entry_date": "2026-10-16",
   "entry_price": 1905.0
+ },
+ "BHEL": {
+  "entry_date": "2026-12-17",
+  "entry_price": 455.7
  },
  "BIOCON": {
   "entry_date": "2026-12-03",
@@ -335,10 +343,6 @@
   "entry_date": "2026-11-03",
   "entry_price": 138.67
  },
- "IREDA": {
-  "entry_date": "2026-11-06",
-  "entry_price": 111.46
- },
  "ITC": {
   "entry_date": "2026-11-03",
   "entry_price": 273.9
@@ -362,6 +366,10 @@
  "KFINTECH": {
   "entry_date": "2026-11-05",
   "entry_price": 926.4
+ },
+ "KIRLOSBROS": {
+  "entry_date": "2026-12-17",
+  "entry_price": 1706.7
  },
  "KOTAKBANK": {
   "entry_date": "2026-10-27",
@@ -455,6 +463,10 @@
   "entry_date": "2026-12-03",
   "entry_price": 41.14
  },
+ "MTARTECH": {
+  "entry_date": "2026-12-17",
+  "entry_price": 7114.5
+ },
  "NAVINFLUOR": {
   "entry_date": "2026-11-05",
   "entry_price": 8845.0
@@ -519,10 +531,6 @@
   "entry_date": "2026-10-13",
   "entry_price": 1404.5
  },
- "RAINBOW": {
-  "entry_date": "2026-12-03",
-  "entry_price": 1341.9
- },
  "RBLBANK": {
   "entry_date": "2026-11-20",
   "entry_price": 398.3
@@ -583,13 +591,13 @@
   "entry_date": "2026-11-05",
   "entry_price": 1829.0
  },
- "SWIGGY": {
-  "entry_date": "2026-12-15",
-  "entry_price": 215.82
- },
  "SYNGENE": {
   "entry_date": "2026-10-28",
   "entry_price": 410.85
+ },
+ "SYRMA": {
+  "entry_date": "2026-12-17",
+  "entry_price": 1680.0
  },
  "TATACHEM": {
   "entry_date": "2026-11-19",
@@ -650,10 +658,6 @@
  "WELSPUNLIV": {
   "entry_date": "2026-10-14",
   "entry_price": 229.58
- },
- "WIPRO": {
-  "entry_date": "2026-10-15",
-  "entry_price": 174.05
  },
  "WOCKPHARMA": {
   "entry_date": "2026-11-19",
