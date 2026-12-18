@@ -43,6 +43,10 @@
   "entry_date": "2026-12-16",
   "entry_price": 1924.4
  },
+ "ALKEM": {
+  "entry_date": "2026-12-18",
+  "entry_price": 5392.5
+ },
  "ANANDRATHI": {
   "entry_date": "2026-10-22",
   "entry_price": 2223.0
@@ -58,6 +62,10 @@
  "ANURAS": {
   "entry_date": "2026-11-13",
   "entry_price": 1300.6
+ },
+ "APARINDS": {
+  "entry_date": "2026-12-18",
+  "entry_price": 16113.0
  },
  "APOLLOHOSP": {
   "entry_date": "2026-11-04",
@@ -115,6 +123,10 @@
   "entry_date": "2026-12-16",
   "entry_price": 243.17
  },
+ "BEML": {
+  "entry_date": "2026-12-18",
+  "entry_price": 2417.5
+ },
  "BHARTIARTL": {
   "entry_date": "2026-10-16",
   "entry_price": 1905.0
@@ -155,6 +167,18 @@
   "entry_date": "2026-11-04",
   "entry_price": 3415.1
  },
+ "CEMPRO": {
+  "entry_date": "2026-12-18",
+  "entry_price": 1392.8
+ },
+ "CGCL": {
+  "entry_date": "2026-12-18",
+  "entry_price": 257.74
+ },
+ "CHOICEIN": {
+  "entry_date": "2026-12-18",
+  "entry_price": 390.75
+ },
  "CIPLA": {
   "entry_date": "2026-11-18",
   "entry_price": 1417.0
@@ -194,6 +218,10 @@
  "DATAPATTNS": {
   "entry_date": "2026-12-03",
   "entry_price": 4425.0
+ },
+ "DEEPAKNTR": {
+  "entry_date": "2026-12-18",
+  "entry_price": 1646.6
  },
  "DELHIVERY": {
   "entry_date": "2026-11-05",
@@ -283,6 +311,10 @@
   "entry_date": "2026-11-04",
   "entry_price": 1739.0
  },
+ "GRANULES": {
+  "entry_date": "2026-12-18",
+  "entry_price": 872.05
+ },
  "GRAPHITE": {
   "entry_date": "2026-12-02",
   "entry_price": 827.7
@@ -306,6 +338,10 @@
  "HDFCLIFE": {
   "entry_date": "2026-11-06",
   "entry_price": 565.3
+ },
+ "HEGAM": {
+  "entry_date": "2026-12-18",
+  "entry_price": 362.1
  },
  "HINDPETRO": {
   "entry_date": "2026-11-04",
@@ -335,6 +371,10 @@
   "entry_date": "2026-11-03",
   "entry_price": 5025.0
  },
+ "INDUSINDBK": {
+  "entry_date": "2026-12-18",
+  "entry_price": 1015.45
+ },
  "INOXINDIA": {
   "entry_date": "2026-11-18",
   "entry_price": 2123.2
@@ -350,10 +390,6 @@
  "ITCHOTELS": {
   "entry_date": "2026-10-29",
   "entry_price": 169.32
- },
- "JKTYRE": {
-  "entry_date": "2026-11-05",
-  "entry_price": 361.95
  },
  "JYOTICNC": {
   "entry_date": "2026-11-12",
@@ -467,9 +503,17 @@
   "entry_date": "2026-12-17",
   "entry_price": 7114.5
  },
+ "NATCOPHARM": {
+  "entry_date": "2026-12-18",
+  "entry_price": 881.65
+ },
  "NAVINFLUOR": {
   "entry_date": "2026-11-05",
   "entry_price": 8845.0
+ },
+ "NETWEB": {
+  "entry_date": "2026-12-18",
+  "entry_price": 4511.2
  },
  "NEULANDLAB": {
   "entry_date": "2026-11-13",
@@ -507,6 +551,10 @@
   "entry_date": "2026-10-19",
   "entry_price": 121.9
  },
+ "POLICYBZR": {
+  "entry_date": "2026-12-18",
+  "entry_price": 1236.0
+ },
  "POLYMED": {
   "entry_date": "2026-12-16",
   "entry_price": 1753.1
@@ -526,6 +574,10 @@
  "PRIVISCL": {
   "entry_date": "2026-11-20",
   "entry_price": 3565.5
+ },
+ "PTCIL": {
+  "entry_date": "2026-12-18",
+  "entry_price": 26570.0
  },
  "PVRINOX": {
   "entry_date": "2026-10-13",
@@ -662,6 +714,10 @@
  "WOCKPHARMA": {
   "entry_date": "2026-11-19",
   "entry_price": 2187.0
+ },
+ "YESBANK": {
+  "entry_date": "2026-12-18",
+  "entry_price": 18.58
  },
  "ZENSARTECH": {
   "entry_date": "2026-10-13",
