@@ -7,14 +7,6 @@
   "entry_date": "2026-12-15",
   "entry_price": 7468.0
  },
- "ABBOTINDIA": {
-  "entry_date": "2026-12-03",
-  "entry_price": 28470.0
- },
- "ABCAPITAL": {
-  "entry_date": "2026-11-05",
-  "entry_price": 396.1
- },
  "ABDL": {
   "entry_date": "2026-11-11",
   "entry_price": 736.5
@@ -63,10 +55,6 @@
   "entry_date": "2026-11-13",
   "entry_price": 1300.6
  },
- "APARINDS": {
-  "entry_date": "2026-12-18",
-  "entry_price": 16113.0
- },
  "APOLLOHOSP": {
   "entry_date": "2026-11-04",
   "entry_price": 8599.5
@@ -74,10 +62,6 @@
  "ASAHIINDIA": {
   "entry_date": "2026-11-03",
   "entry_price": 991.45
- },
- "ASIANPAINT": {
-  "entry_date": "2026-11-05",
-  "entry_price": 2523.8
  },
  "ATHERENERG": {
   "entry_date": "2026-10-27",
@@ -127,10 +111,6 @@
   "entry_date": "2026-12-18",
   "entry_price": 2417.5
  },
- "BHARTIARTL": {
-  "entry_date": "2026-10-16",
-  "entry_price": 1905.0
- },
  "BHEL": {
   "entry_date": "2026-12-17",
   "entry_price": 455.7
@@ -155,25 +135,13 @@
   "entry_date": "2026-10-28",
   "entry_price": 3485.0
  },
- "CARBORUNIV": {
-  "entry_date": "2026-12-15",
-  "entry_price": 1102.1
- },
  "CDSL": {
   "entry_date": "2026-11-05",
   "entry_price": 1334.0
  },
- "CEATLTD": {
-  "entry_date": "2026-11-04",
-  "entry_price": 3415.1
- },
  "CEMPRO": {
   "entry_date": "2026-12-18",
   "entry_price": 1392.8
- },
- "CGCL": {
-  "entry_date": "2026-12-18",
-  "entry_price": 257.74
  },
  "CHOICEIN": {
   "entry_date": "2026-12-18",
@@ -182,6 +150,10 @@
  "CIPLA": {
   "entry_date": "2026-11-18",
   "entry_price": 1417.0
+ },
+ "CLEANMAX": {
+  "entry_date": "2026-12-22",
+  "entry_price": 1339.8
  },
  "CMPDI": {
   "entry_date": "2026-12-03",
@@ -219,10 +191,6 @@
   "entry_date": "2026-12-03",
   "entry_price": 4425.0
  },
- "DEEPAKNTR": {
-  "entry_date": "2026-12-18",
-  "entry_price": 1646.6
- },
  "DELHIVERY": {
   "entry_date": "2026-11-05",
   "entry_price": 430.05
@@ -238,10 +206,6 @@
  "DOMS": {
   "entry_date": "2026-11-19",
   "entry_price": 2104.2
- },
- "DRREDDY": {
-  "entry_date": "2026-10-13",
-  "entry_price": 1240.0
  },
  "EICHERMOT": {
   "entry_date": "2026-11-05",
@@ -287,9 +251,9 @@
   "entry_date": "2026-11-04",
   "entry_price": 835.65
  },
- "GAIL": {
-  "entry_date": "2026-12-03",
-  "entry_price": 189.96
+ "FSL": {
+  "entry_date": "2026-12-22",
+  "entry_price": 304.9
  },
  "GILLETTE": {
   "entry_date": "2026-12-04",
@@ -302,14 +266,6 @@
  "GLENMARK": {
   "entry_date": "2026-11-03",
   "entry_price": 2408.0
- },
- "GODREJIND": {
-  "entry_date": "2026-12-16",
-  "entry_price": 1116.4
- },
- "GODREJPROP": {
-  "entry_date": "2026-11-04",
-  "entry_price": 1739.0
  },
  "GRANULES": {
   "entry_date": "2026-12-18",
@@ -403,10 +359,6 @@
   "entry_date": "2026-11-05",
   "entry_price": 926.4
  },
- "KIRLOSBROS": {
-  "entry_date": "2026-12-17",
-  "entry_price": 1706.7
- },
  "KOTAKBANK": {
   "entry_date": "2026-10-27",
   "entry_price": 442.5
@@ -415,17 +367,9 @@
   "entry_date": "2026-11-03",
   "entry_price": 1160.0
  },
- "LALPATHLAB": {
-  "entry_date": "2026-11-04",
-  "entry_price": 2029.4
- },
  "LAURUSLABS": {
   "entry_date": "2026-10-16",
   "entry_price": 2060.1
- },
- "LEMONTREE": {
-  "entry_date": "2026-11-04",
-  "entry_price": 115.57
  },
  "LENSKART": {
   "entry_date": "2026-11-05",
@@ -450,10 +394,6 @@
  "M&M": {
   "entry_date": "2026-11-05",
   "entry_price": 3127.5
- },
- "MAHABANK": {
-  "entry_date": "2026-11-06",
-  "entry_price": 86.91
  },
  "MANKIND": {
   "entry_date": "2026-11-04",
@@ -511,10 +451,6 @@
   "entry_date": "2026-11-05",
   "entry_price": 8845.0
  },
- "NETWEB": {
-  "entry_date": "2026-12-18",
-  "entry_price": 4511.2
- },
  "NEULANDLAB": {
   "entry_date": "2026-11-13",
   "entry_price": 21078.0
@@ -527,10 +463,6 @@
   "entry_date": "2026-10-29",
   "entry_price": 352.9
  },
- "OBEROIRLTY": {
-  "entry_date": "2026-11-12",
-  "entry_price": 1817.0
- },
  "PERSISTENT": {
   "entry_date": "2026-10-21",
   "entry_price": 5858.5
@@ -538,10 +470,6 @@
  "PETRONET": {
   "entry_date": "2026-11-03",
   "entry_price": 303.0
- },
- "PGEL": {
-  "entry_date": "2026-11-05",
-  "entry_price": 549.15
  },
  "PIDILITIND": {
   "entry_date": "2026-11-20",
@@ -603,10 +531,6 @@
   "entry_date": "2026-11-04",
   "entry_price": 4430.8
  },
- "SBILIFE": {
-  "entry_date": "2026-11-05",
-  "entry_price": 1735.0
- },
  "SBIN": {
   "entry_date": "2026-11-05",
   "entry_price": 1006.4
@@ -623,17 +547,13 @@
   "entry_date": "2026-11-12",
   "entry_price": 777.6
  },
- "SOBHA": {
-  "entry_date": "2026-11-05",
-  "entry_price": 1291.9
+ "SJVN": {
+  "entry_date": "2026-12-22",
+  "entry_price": 63.82
  },
  "SONACOMS": {
   "entry_date": "2026-10-27",
   "entry_price": 851.85
- },
- "SRF": {
-  "entry_date": "2026-12-15",
-  "entry_price": 2663.0
  },
  "STARHEALTH": {
   "entry_date": "2026-11-08",
@@ -650,10 +570,6 @@
  "SYRMA": {
   "entry_date": "2026-12-17",
   "entry_price": 1680.0
- },
- "TATACHEM": {
-  "entry_date": "2026-11-19",
-  "entry_price": 650.05
  },
  "TATACONSUM": {
   "entry_date": "2026-10-29",
@@ -679,18 +595,6 @@
   "entry_date": "2026-11-03",
   "entry_price": 23.79
  },
- "TVSMOTOR": {
-  "entry_date": "2026-10-28",
-  "entry_price": 4239.9
- },
- "UBL": {
-  "entry_date": "2026-11-19",
-  "entry_price": 1271.6
- },
- "UNIONBANK": {
-  "entry_date": "2026-10-22",
-  "entry_price": 182.85
- },
  "UNOMINDA": {
   "entry_date": "2026-11-04",
   "entry_price": 1196.9
@@ -714,10 +618,6 @@
  "WOCKPHARMA": {
   "entry_date": "2026-11-19",
   "entry_price": 2187.0
- },
- "YESBANK": {
-  "entry_date": "2026-12-18",
-  "entry_price": 18.58
  },
  "ZENSARTECH": {
   "entry_date": "2026-10-13",
