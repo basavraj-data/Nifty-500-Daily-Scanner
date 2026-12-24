@@ -79,17 +79,9 @@
   "entry_date": "2026-12-17",
   "entry_price": 2721.2
  },
- "BAJAJHLDNG": {
-  "entry_date": "2026-11-11",
-  "entry_price": 11340.0
- },
  "BAJFINANCE": {
   "entry_date": "2026-11-05",
   "entry_price": 1070.0
- },
- "BALKRISIND": {
-  "entry_date": "2026-11-03",
-  "entry_price": 2190.5
  },
  "BANKBARODA": {
   "entry_date": "2026-11-04",
@@ -131,10 +123,6 @@
   "entry_date": "2026-10-28",
   "entry_price": 3485.0
  },
- "CDSL": {
-  "entry_date": "2026-11-05",
-  "entry_price": 1334.0
- },
  "CEMPRO": {
   "entry_date": "2026-12-18",
   "entry_price": 1392.8
@@ -142,10 +130,6 @@
  "CIPLA": {
   "entry_date": "2026-11-18",
   "entry_price": 1417.0
- },
- "CLEANMAX": {
-  "entry_date": "2026-12-22",
-  "entry_price": 1339.8
  },
  "CMPDI": {
   "entry_date": "2026-12-03",
@@ -199,10 +183,6 @@
   "entry_date": "2026-11-19",
   "entry_price": 2104.2
  },
- "ECLERX": {
-  "entry_date": "2026-12-23",
-  "entry_price": 1659.3
- },
  "EICHERMOT": {
   "entry_date": "2026-11-05",
   "entry_price": 7713.0
@@ -210,10 +190,6 @@
  "EIHOTEL": {
   "entry_date": "2026-11-05",
   "entry_price": 307.75
- },
- "EMAMILTD": {
-  "entry_date": "2026-11-08",
-  "entry_price": 391.3
  },
  "EMCURE": {
   "entry_date": "2026-11-03",
@@ -226,6 +202,10 @@
  "ETERNAL": {
   "entry_date": "2026-10-30",
   "entry_price": 343.65
+ },
+ "EXIDEIND": {
+  "entry_date": "2026-12-24",
+  "entry_price": 409.75
  },
  "FACT": {
   "entry_date": "2026-12-15",
@@ -251,10 +231,6 @@
   "entry_date": "2026-12-22",
   "entry_price": 304.9
  },
- "GILLETTE": {
-  "entry_date": "2026-12-04",
-  "entry_price": 7542.5
- },
  "GLAND": {
   "entry_date": "2026-11-03",
   "entry_price": 3158.9
@@ -267,17 +243,9 @@
   "entry_date": "2026-12-18",
   "entry_price": 872.05
  },
- "GRAPHITE": {
-  "entry_date": "2026-12-02",
-  "entry_price": 827.7
- },
  "GROWW": {
   "entry_date": "2026-11-03",
   "entry_price": 205.98
- },
- "HCLTECH": {
-  "entry_date": "2026-12-15",
-  "entry_price": 1532.5
  },
  "HDFCAMC": {
   "entry_date": "2026-11-03",
@@ -315,10 +283,6 @@
   "entry_date": "2026-10-16",
   "entry_price": 772.1
  },
- "INDIGO": {
-  "entry_date": "2026-11-03",
-  "entry_price": 5025.0
- },
  "INDUSINDBK": {
   "entry_date": "2026-12-18",
   "entry_price": 1015.45
@@ -338,6 +302,10 @@
  "ITCHOTELS": {
   "entry_date": "2026-10-29",
   "entry_price": 169.32
+ },
+ "JUBLINGREA": {
+  "entry_date": "2026-12-24",
+  "entry_price": 662.4
  },
  "JYOTICNC": {
   "entry_date": "2026-11-12",
@@ -599,10 +567,6 @@
   "entry_date": "2026-11-18",
   "entry_price": 1533.6
  },
- "VOLTAS": {
-  "entry_date": "2026-11-11",
-  "entry_price": 1122.7
- },
  "WELSPUNLIV": {
   "entry_date": "2026-10-14",
   "entry_price": 229.58
@@ -610,6 +574,10 @@
  "WOCKPHARMA": {
   "entry_date": "2026-11-19",
   "entry_price": 2187.0
+ },
+ "YESBANK": {
+  "entry_date": "2026-12-24",
+  "entry_price": 19.69
  },
  "ZENSARTECH": {
   "entry_date": "2026-10-13",
